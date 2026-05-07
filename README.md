@@ -213,14 +213,9 @@ This tests:
 ## 🔒 Data Privacy
 
 The `artifacts/models/` directory contains trained models but no raw sales data.
-
-## 📄 License
-
-[Add your license here]
-
 ## 👤 Author
 
-[Abhishek Kumar]
+Abhishek Kumar
 
 ## 🤝 Contributing
 
@@ -240,6 +235,6 @@ The `artifacts/models/` directory contains trained models but no raw sales data.
 **Issue**: API port already in use
 - Solution: Change port with `--port 9000` flag
 
-## 📞 Support
+
 
 For issues or questions, refer to the API documentation at `/docs` when the server is running.
